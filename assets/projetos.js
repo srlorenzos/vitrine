@@ -170,7 +170,7 @@ export const projetos = [
     status: 'pronto',
     demo: null,
     codigo: `${GITHUB}/coube-desinstalador`,
-    site: 'https://coube-solutions.vercel.app',
+    site: 'https://solutions.coube.shop',
   },
   {
     id: 'coube-turbo',
@@ -184,7 +184,7 @@ export const projetos = [
     status: 'pronto',
     demo: null,
     codigo: `${GITHUB}/coube-turbo`,
-    site: 'https://coube-solutions.vercel.app',
+    site: 'https://solutions.coube.shop',
   },
   {
     id: 'coube-atualiza',
@@ -198,7 +198,7 @@ export const projetos = [
     status: 'pronto',
     demo: null,
     codigo: `${GITHUB}/coube-atualiza`,
-    site: 'https://coube-solutions.vercel.app',
+    site: 'https://solutions.coube.shop',
   },
   {
     id: 'coube-escudo',
@@ -212,7 +212,7 @@ export const projetos = [
     status: 'pronto',
     demo: null,
     codigo: `${GITHUB}/coube-escudo`,
-    site: 'https://coube-solutions.vercel.app',
+    site: 'https://solutions.coube.shop',
   },
   {
     id: 'coube-drivers',
@@ -226,7 +226,7 @@ export const projetos = [
     status: 'pronto',
     demo: null,
     codigo: `${GITHUB}/coube-drivers`,
-    site: 'https://coube-solutions.vercel.app',
+    site: 'https://solutions.coube.shop',
   },
   {
     id: 'horda-infinita',

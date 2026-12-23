@@ -114,7 +114,7 @@ const CH = (fn,...a) => `data-ch="${fn}"${a.length?` data-p="${esc(JSON.stringif
 function filtrarNews(k){ S.newsFiltro=k; pgNoticias(); }
 function copiarIndic(i){ copiar(S.cfg.config.indicacoes[i]?.link); }
 function abrirPasta(){ call("abrir_pasta_dados"); }
-function abrirSite(caminho){ call("abrir_link",(S.est?.site||"https://quorum-trader.netlify.app")+caminho); }
+function abrirSite(caminho){ call("abrir_link",(S.est?.site||"https://quorum.coube.shop")+caminho); }
 function atualizarSlider(el){ const mn=+el.min,mx=+el.max; el.style.setProperty("--p",((el.value-mn)/(mx-mn)*100)+"%"); const l=$("#"+el.id+"V"); if(l) l.textContent=String(el.value).replace(".",",")+el.dataset.suf; }
 let ACOES = null;
 const ACOES_EXTRA = {};
@@ -579,7 +579,7 @@ async function resetSim(b){ if(!await confirmar("Reiniciar simulação?","Saldo,
 
 /* ============================================================ LICENÇA */
 const PRECOS={ia:"R$ 79/mês",essencial:"R$ 297",pro:"R$ 497",ag_momento:"R$ 59",ag_noticias:"R$ 79",ag_macd:"R$ 59",ag_bollinger:"R$ 59",ativos_ilimitados:"R$ 99"};
-function comprar(item){ call("abrir_link",(S.est?.site||"https://quorum-trader.netlify.app")+"/#planos"+(item?"?item="+item:"")); }
+function comprar(item){ call("abrir_link",(S.est?.site||"https://quorum.coube.shop")+"/#planos"+(item?"?item="+item:"")); }
 function pgLicenca(){
   const L=S.est.licenca, AD=S.cfg.addons;
   const feats=[["Modo simulado com dados reais",true],["Modo real (MT5 / Binance)",L.real],[`Até ${L.max_ativos>=999?"ilimitados":L.max_ativos} ativos`,true],["3 agentes base: Tendência, Reversão, Rompimento",true],
