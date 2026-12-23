@@ -26,7 +26,7 @@ export const projetos = [
     status: 'pronto',
     demo: 'demos/rumo/',
     codigo: `${GITHUB}/rumo-showcase`,
-    site: 'https://rumo-demo-phi.vercel.app/baixar',
+    site: 'https://rumo.coube.shop/baixar',
   },
   {
     id: 'reinos-em-disputa',
@@ -52,7 +52,7 @@ export const projetos = [
     preview: 'veil-wardens',
     status: 'pronto',
     demo: null,
-    site: 'https://veil-wardens-demo.vercel.app',
+    site: 'https://veil.coube.shop',
   },
   {
     id: 'quorum-trader',

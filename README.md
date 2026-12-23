@@ -1,6 +1,6 @@
 # vitrine
 
-Portfólio estático de Eduardo Lorenzo ([srlorenzos](https://github.com/srlorenzos)) com demos que rodam no navegador. HTML, CSS e JavaScript puros, sem framework e sem CDN. Publicado na Vercel ([srlorenzos.vercel.app](https://srlorenzos.vercel.app)); o deploy é feito a partir de uma cópia local sem `.git`, não por integração automática com este repositório.
+Portfólio estático de Eduardo Lorenzo ([srlorenzos](https://github.com/srlorenzos)) com demos que rodam no navegador. HTML, CSS e JavaScript puros, sem framework e sem CDN. Publicado na Vercel ([srlorenzos.vercel.app](https://portfolio.coube.shop)); o deploy é feito a partir de uma cópia local sem `.git`, não por integração automática com este repositório.
 
 ## Estrutura
 

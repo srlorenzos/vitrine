@@ -69,7 +69,7 @@ export const emConstrucao = [
     icone: 'veil-wardens',
     preview: 'veil-wardens',
     imagem: null,
-    site: 'https://veil-wardens-demo.vercel.app',
+    site: 'https://veil.coube.shop',
   },
   {
     id: 'cidade-estado',
